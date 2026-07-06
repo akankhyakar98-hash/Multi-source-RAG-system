@@ -1,0 +1,12 @@
+python-dotenv
+streamlit
+sentence-transformers
+Llmaindex-community
+Llmaindex
+Llmaindex-huggingface
+Llmaindex-text-splitters
+unstructured
+unstructured[pdf]
+Llmaindex-unstructured
+Llmaindex-chroma
+Llmaindex-groq
